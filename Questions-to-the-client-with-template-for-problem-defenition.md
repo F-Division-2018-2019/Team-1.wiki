@@ -4,6 +4,7 @@ Sl.no|Questions|The questions help the designer to|
 02|how the model should interact with environment,does it eco friendly?|Objective|
 03|What is the aim of the model?|Objective|
 04|should it be manual or automatic|Objective|
+05|what does the prominent thing the model is capable for?|objective|
 05|what should be the size of the beetle?|Constraint|
 06|what should be the cost of the model?|Constraint|
 07|How many different colours should it be made up of?|Constraint|
@@ -24,8 +25,8 @@ Sl.no|objectives|
 Priorize the identified design objectives 
 priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
 
-Objectives| Students study purpose|Eco friendly|clear appearance of features|Manually controlled|Rank|                                               
-----------|-----------------------|------------|----------------------------|-------------------|----|
+Objectives| Students study purpose|Eco friendly|clear appearance of features|Manually controlled|capable to carry secret information|                                               
+----------|-----------------------|------------|----------------------------|-------------------|-------------------------|
 students study purpose|**|0|                   |           |              |                |                                   
 Eco friendly|                  |           |               |               |
 Clear appearance of features|               |            |              |               |
