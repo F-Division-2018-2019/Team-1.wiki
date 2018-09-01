@@ -3,7 +3,7 @@
 * Plastic pearls
 * Simple switch
 * SPDT switch
-* 6x bysicle spokes
+* 6x bicycle spokes
 * Sharp blades
 * Glue gun
 * Gear motor
