@@ -1,8 +1,8 @@
 * 1.5v moters 
 * Paper clips
 * Plastic pearls
-* Simple swicth
-* SPDT swicth
+* Simple switch
+* SPDT switch
 * 6x bysicle spokes
 * Sharp blades
 * Glue gun
