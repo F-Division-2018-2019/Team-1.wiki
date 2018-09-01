@@ -6,5 +6,4 @@ The sources are as follows :
 * Online shops
 * Seniors guidelines 
 * Teachers guidelines
-
-
+* Local shops
