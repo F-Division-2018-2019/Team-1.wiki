@@ -1,4 +1,4 @@
-* 1.5v moters 
+* 1.5v motors 
 * Paper clips
 * Plastic pearls
 * Simple switch
@@ -6,5 +6,5 @@
 * 6x bysicle spokes
 * Sharp blades
 * Glue gun
-* Gear moter
+* Gear motor
 * AA battery holder
