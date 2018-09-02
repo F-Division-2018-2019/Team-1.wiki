@@ -35,14 +35,14 @@ Manually controlled|0|0|0|**|0|0|
 capable of carrying secret information|0|0|0|1|**|1|  
 
 Rank the objectives in order of decreasing value of importance and the list is 
-* 1. Eco friendly
+* 1.Eco friendly
 * 2.Clear appearance of features
 * 3.students study purpose
 * 4.Capable of carrying secret information
 * 5.manually controlled
 
 Problem defenition version 1.1
-Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.
+* Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.
 
 
 
