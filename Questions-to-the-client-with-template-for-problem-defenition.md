@@ -49,24 +49,24 @@ Problem defenition version 1.1
 
 
 
-
-
-1.3 Identify constraints 
-01.
-02.
-03.
+1.3 Identify constraints
+ 
+* 01.
+* 02.
+* 03.
 
 problem defenition version 1.2
 
-
+* Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.
 
 
 
 
 1.3 Establish functios
-01.
-02.
-03.
+* 01.
+* 02.
+* 03.
 
 
 Problem defenition version 1.3
+* Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.
