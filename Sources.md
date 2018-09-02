@@ -1,4 +1,4 @@
-The sources are as follows :
+* The sources are as follows :
 * Youtube videos 
 * Online websites
 * Books
@@ -7,3 +7,4 @@ The sources are as follows :
 * Seniors guidelines 
 * Teachers guidelines
 * Local shops
+* Guidance of expertise
