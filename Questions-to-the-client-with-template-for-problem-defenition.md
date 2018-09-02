@@ -20,17 +20,19 @@ Sl.no|objectives|
 01|students study purpose|
 02|Eco friendly|            
 03|Clear appearance of features| 
-04|Manually controlled|  
+04|Manually controlled| 
+05|carry the secret information| 
 
 Priorize the identified design objectives 
 priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
 
-Objectives| Students study purpose|Eco friendly|clear appearance of features|Manually controlled|capable to carry secret information|                                               
-----------|-----------------------|------------|----------------------------|-------------------|-------------------------|
-students study purpose|**|0|                   |           |              |                |                                   
-Eco friendly|                  |           |               |               |
-Clear appearance of features|               |            |              |               |
-Manually controlled           |         |             |             |               |
+Objectives| Students study purpose|Eco friendly|clear appearance of features|Manually controlled|capable to carry secret information|credits|                                               
+----------|-----------------------|------------|----------------------------|-------------------|-------------------------|-------|
+students study purpose|**|0|0|1|1|2|                                   
+Eco friendly|1|**|1|1|1|4|          
+Clear appearance of features|1|0|**|1|1|3|            
+Manually controlled|0|0|0|**|0|0|           
+capable of carrying secret information|0|0|0|1|**|1|  
 
 Rank the objectives in order of decreasing value of importance and the list is 
 01.
