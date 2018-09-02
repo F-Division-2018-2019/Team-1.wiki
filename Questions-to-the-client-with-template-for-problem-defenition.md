@@ -35,12 +35,14 @@ Manually controlled|0|0|0|**|0|0|
 capable of carrying secret information|0|0|0|1|**|1|  
 
 Rank the objectives in order of decreasing value of importance and the list is 
-01.
-02.
-03.
-04.
+* 1. Eco friendly
+* 2.Clear appearance of features
+* 3.students study purpose
+* 4.Capable of carrying secret information
+* 5.manually controlled
 
 Problem defenition version 1.1
+
 
 
 
