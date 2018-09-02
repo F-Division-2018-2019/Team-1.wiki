@@ -51,8 +51,8 @@ Problem defenition version 1.1
 
 1.3 Identify constraints
  
-* 1. 8*8*8 size
-* 2. Within 4000
+* 1. 8,8,8 size of lengh bredth and height respectively
+* 2. Within 4000 rupees cost
 * 3. Minimum 3 colours
 * 4.  within 1.5 kg
 
@@ -70,4 +70,4 @@ problem defenition version 1.2
 
 
 Problem defenition version 1.3
-* Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.The size of the beetle should be of 8*8*8 dimensions and cost of the model should be within 4000.The beetle should be made up of minimum 3 colours so that people can understand the fascinating feature of the beetle and it should weigh within 1.5 kg so that it can be easily carriable.The robotic model should be capable of grass cutting as it is its basic function for living and it should possess forward and backward movements. 
+* Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.The size of the beetle should be of 8,8,8 in lengh ,bredth and height dimensions respectively and cost of the model should be within 4000.The beetle should be made up of minimum 3 colours so that people can understand the fascinating feature of the beetle and it should weigh within 1.5 kg so that it can be easily carriable.The robotic model should be capable of grass cutting as it is its basic function for living and it should possess forward and backward movements. 
