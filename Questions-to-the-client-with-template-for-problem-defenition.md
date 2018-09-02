@@ -42,7 +42,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 * 5.manually controlled
 
 Problem defenition version 1.1
-
+Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.
 
 
 
