@@ -50,7 +50,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
  5.Manually controlled
 
-Problem defenition version 1.1
+##   Problem defenition version 1.1
 * Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is very attractive and  capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.
 
 
@@ -58,25 +58,30 @@ Problem defenition version 1.1
 
 
 
-1.3 Identify constraints
+##  1.3 Identify constraints
  
-* 1. 8,8,8 cm size of lenght,bredth and height respectively
-* 2. Within Rs.4000 cost
-* 3. Minimum 3 colours
-* 4.  within 1.5 kg
+ 1. 8,8,8 cm size of lenght,bredth and height respectively
 
-problem defenition version 1.2
+ 2. Within Rs.4000 cost
+
+ 3. Minimum 3 colours
+
+ 4.  within 1.5 kg
+
+##  problem defenition version 1.2
 
 * Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is very attractive and capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.The size of the beetle should be of 8,8,8 cm in lenght,height,bredth dimensions respectively and cost of the model should be within Rs.4000.The beetle should be made up of minimum 3 colours so that people can understand the fascinating feature of the beetle and it should weigh within 1.5 kg so that it can be easily carriable.
 
 
 
 
-1.3 Establish functios
-* 1. Grass cutting which is its basic function
-* 2. Forward and backward movement
+##  1.3 Establish functios
+
+ 1. Grass cutting which is its basic function
+
+ 2. Forward and backward movement
  
 
 
-Problem defenition version 1.3
+##  Problem defenition version 1.3
 * Newly launched insect museum is willing to make an eco-friendly bug bots through which they can show the audience the basic features of various insects.The model should aim to help the students in learning and which is very attractive and capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is manually controlled.The size of the beetle should be of 8,8,8 cm in lenght ,bredth and height dimensions respectively and cost of the model should be within 4000.The beetle should be made up of minimum 3 colours so that people can understand the fascinating feature of the beetle and it should weigh within 1.5 kg so that it can be easily carriable.The robotic model should be capable of grass cutting as it is its basic function for living and it should possess forward and backward movements. 
