@@ -1,7 +1,7 @@
-1. 1.5V MOTERS: the main aspect of selecting the motor is to it consumes less power 
-*.and it consumes less space.
-*.it has less weight comparatevely.
-*.and t is usefull in moving of the robot.
+1. 1.5V MOTERS: the main aspect of selecting the motor is that it consumes less power 
+*. it consumes less space.
+*.it has comparatevely less weight.
+*.and t is usefull in moving  the robot.
 
 2. PAPER CLIPS:there are two types of cips,
 *.it can be of 2 feets of wire around 22/24 gauge size.
