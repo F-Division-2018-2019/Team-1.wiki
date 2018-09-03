@@ -1,5 +1,5 @@
-Sl.no|Questions|The questions help the designer to|
------|---------|----------------------------------|
+Sl.no|Questions|The questions help the designer to|Answers|
+-----|---------|----------------------------------|-------|
 01|For whom  does it useful for study?|Objective|
 02|how the model should interact with environment,does it eco friendly?|Objective|
 03|What is the aim of the model?|Objective|
