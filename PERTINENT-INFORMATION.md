@@ -52,7 +52,7 @@ RAW MATERIALS USED
 * Gear motor
 * AA battery holder
 
-USE OF MATERIALS IN THE INFORMATION
+USE OF MATERIALS IN THE MODEL
 
 1. 1.5V MOTERS: the main aspect of selecting the motor is that it consumes less power 
 *. it consumes less space.
