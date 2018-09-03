@@ -1,7 +1,7 @@
 ## Introduction
-*Need statement-Making a bug bot
-* 
-
+* ### Need statement - making a bug bot 
+* ### Designers - Amrut R Putani(605), Chinmay M Chabbi (623),Manjunath K Korannavar(631),Ranjit Singh 
+* ### Client - Madhu Asundi madam
 Sl.no|Questions|The questions help the designer to|Answers|
 -----|---------|----------------------------------|-------|
 01|How the model should look like?|Objective|very attractive|
@@ -21,7 +21,7 @@ Step 1:Prepare a list of design objectives
 
 Sl.no|objectives|
 -----|----------|
-01|students study purpose|
+01|Very attractive|
 02|Eco friendly|            
 03|Clear appearance of features| 
 04|Manually controlled| 
