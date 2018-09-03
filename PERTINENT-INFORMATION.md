@@ -37,3 +37,17 @@ for example:spider bot
 https://youtu.be/-vVblGlIMgw
 
 * Now a days we can see the insects that utilizes the solar energy for their functions
+
+
+RAW MATERIALS USED
+
+* 1.5v motors 
+* Paper clips
+* Plastic pearls
+* Simple switch
+* SPDT switch
+* 6x bicycle spokes
+* Sharp blades
+* Glue gun
+* Gear motor
+* AA battery holder
