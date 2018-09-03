@@ -68,7 +68,7 @@ https://youtu.be/-vVblGlIMgw
 * The overall heat shrinks that will fit over the motor shraft .
 * It will fit over the terminal connector.
 
-3.PLASTIC PEARLS:
+3. PLASTIC PEARLS:
 
 * It is used for the making the making the eyes of the robot.
 * It is used to make design the shell of the robot.
@@ -122,7 +122,7 @@ https://youtu.be/-vVblGlIMgw
 * These are the wheels for which machine is ampliflying force combined with the wheels in it.
 * It is circular in shape and that is a hard material and it may be maid with a solid.
 
-sl NO|PARTS USED|MECHANISM|LINKS|
+SL. NO|PARTS USED|MECHANISM|LINKS|
 -----|----------|---------|-----|
 1|axel wheel is a mechanical type |controlled rotational motion|www.softschool.com|
 2|ball bearing is a mechanical type|controlling the friction |htttp://www.astbearings.com|
