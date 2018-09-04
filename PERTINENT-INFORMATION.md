@@ -60,7 +60,10 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 ***
 ## USE OF MATERIALS IN THE MODEL
 
-### 1. 1.5V MOTERS: 
+### 1. 1.5V MOTORS:
+
+
+
 * The main aspect of selecting the motor is that it consumes less power 
 * It consumes less space.
 * It has comparatevely less weight.
@@ -127,7 +130,7 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 
 ### 9. GEAR MOTOR:
 
-
+![GEAR MOTOR](https://modellbahnmarkt24.de/images/product_images/popup_images/163791_0.jpg)
 
 * It is mainly helps in attaching all the small rods in the robot.
 * It helps in doing the other function of the robot.
