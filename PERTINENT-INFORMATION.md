@@ -17,7 +17,7 @@
 
 ## SOURCES OF INFORMATION
  
-* The sources are as follows :
+### #  The sources are as follows :
 * Youtube videos 
 * Online websites
 * Books
@@ -59,13 +59,13 @@ https://youtu.be/-vVblGlIMgw
 ***
 ## USE OF MATERIALS IN THE MODEL
 
-**1. 1.5V MOTERS: **
+### 1. 1.5V MOTERS: 
 * The main aspect of selecting the motor is that it consumes less power 
 * It consumes less space.
 * It has comparatevely less weight.
 * It is usefull in moving  the robot.
 
-2. PAPER CLIPS:
+### 2. PAPER CLIPS:
 
 ![](http://res.freestockphotos.biz/pictures/17/17793-blue-paper-clips-pv.jpg)
 
@@ -74,7 +74,7 @@ https://youtu.be/-vVblGlIMgw
 * The overall heat shrinks that will fit over the motor shraft .
 * It will fit over the terminal connector.
 
-3. PLASTIC PEARLS:
+### 3. PLASTIC PEARLS:
 
 ![PLASTIC PEARL](https://www.maxpixel.net/static/photo/1x/Countless-Color-Colorful-Mess-Chain-Small-Beads-1288195.jpg)
 
@@ -82,7 +82,7 @@ https://youtu.be/-vVblGlIMgw
 * It is used to make design the shell of the robot.
 * By using this we can design the outer core of the robot.
 
-4. SIMPLE SWITCH:
+### 4. SIMPLE SWITCH:
 
 ![SIMPLE SWITCH](http://www.ossmann.com/images/ethernet.jpeg)
 
@@ -90,7 +90,7 @@ https://youtu.be/-vVblGlIMgw
 * By the simple switch we can connect very easily.
 * The switch is used and connect the connections of the robot.
 
-5. SPDT SWICH:
+### 5. SPDT SWICH:
 
 ![SPDT SWITCH](https://upload.wikimedia.org/wikipedia/commons/0/0f/TRS_and_TRRS.jpg)
 
@@ -98,7 +98,7 @@ https://youtu.be/-vVblGlIMgw
 * We can connect all the connection to this swich soo that we can serve the function.
 * It easily helps in the flow of electricity through the switch.
 
-6. 6X BICYCLE SPOKES:
+### 6. 6X BICYCLE SPOKES:
 
 ![6X BICYCLE SPOKES](https://www.publicdomainpictures.net/pictures/40000/velka/bike-tire-spokes.jpg)
 
@@ -107,7 +107,7 @@ https://youtu.be/-vVblGlIMgw
 * These spokes can easily movable so that we can use for the function of moving.
 * These spokes are very smooth soit can easily serve the moving function.
 
-7. SHARP SCISSOR BLADES:
+### 7. SHARP SCISSOR BLADES:
 
 ![SHARP SCISSOR BLADES](https://www.publicdomainpictures.net/pictures/100000/velka/blades-of-a-pair-of-scissors.jpg)
 
@@ -115,7 +115,7 @@ https://youtu.be/-vVblGlIMgw
 * These blades are kept infront the mouth of the robot so that it can cut the things easily.
 * These blades are also used as the purpose of protection.
 
-8. GLUE GUN:
+### 8. GLUE GUN:
 
 ![GLUE GUN](https://c1.staticflickr.com/2/1498/26777076285_671f2b2166_b.jpg)
 
@@ -124,7 +124,7 @@ https://youtu.be/-vVblGlIMgw
 * It is used in water as well as for the making in the robot.
 * The main purpose of this is this has the high resistance power of the gum.
 
-9. GEAR MOTOR:
+### 9. GEAR MOTOR:
 
 
 
@@ -132,7 +132,7 @@ https://youtu.be/-vVblGlIMgw
 * It helps in doing the other function of the robot.
 * It has the efficient power for the robot.
 
-10. AA BATTERY HOLDER:
+### 10. AA BATTERY HOLDER:
 
 ![AA BATERY HOLDER](https://upload.wikimedia.org/wikipedia/commons/5/56/6x_AA_battery_holder_with_DC_plug.jpg)
 
@@ -140,14 +140,14 @@ https://youtu.be/-vVblGlIMgw
 * The main function of this is to helps in supply of the power.
 * The main application of this is to transfer the energy to the robot...
 
-11. AXLE WHEELS:
+### 11. AXLE WHEELS:
 
 
 
 * These are the wheels for which machine is ampliflying force combined with the wheels in it.
 * It is circular in shape and that is a hard material and it may be maid with a solid.
 
-SL. NO|PARTS USED|MECHANISM|LINKS|
+##  SL. NO|## PARTS USED|## MECHANISM|## LINKS|
 -----|----------|---------|-----|**_``_**
 1|axle wheel is a mechanical type |controlled rotational motion|www.softschool.com|
 2|ball bearing is a mechanical type|controlling the friction |htttp://www.astbearings.com|
