@@ -55,10 +55,11 @@ https://youtu.be/-vVblGlIMgw
 * Gear motor
 * AA battery holder
 
+
+***
 ## USE OF MATERIALS IN THE MODEL
 
-1. 1.5V MOTERS:
- 
+**1. 1.5V MOTERS: **
 * The main aspect of selecting the motor is that it consumes less power 
 * It consumes less space.
 * It has comparatevely less weight.
@@ -147,7 +148,7 @@ https://youtu.be/-vVblGlIMgw
 * It is circular in shape and that is a hard material and it may be maid with a solid.
 
 SL. NO|PARTS USED|MECHANISM|LINKS|
------|----------|---------|-----|
+-----|----------|---------|-----|**_``_**
 1|axle wheel is a mechanical type |controlled rotational motion|www.softschool.com|
 2|ball bearing is a mechanical type|controlling the friction |htttp://www.astbearings.com|
 3|servo is a mechanical type|it is helps in rotational motion|http:www.pololu.com|
