@@ -39,7 +39,7 @@ https://youtu.be/35iy8OrhG7Y
 for example:spider bot(2)
 https://youtu.be/-vVblGlIMgw
 
-* Now a days we can see the insects that utilizes the solar energy for their functions
+* Now a days we can see the insects that utilizes the solar energy for their functions(3)
 https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&height=192
 
 
@@ -163,5 +163,6 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAAhwGhF8 https://youtu.be/lTZbv0zsZb0 https://youtu.be/2DvZXE5rFmg https://youtu.be/QcIiINAPpe4 https://youtu.be/8H4Y1TF4p4c https://youtu.be/bkgLizE5CxQ https://youtu.be/n2c58fPgc-I https://youtu.be/kjoz72SVVys https://youtu.be/fPLnUEI9Mf4 https://youtu.be/s6X6d-RXNps https://youtu.be/Wv1-eW0_AVE https://youtu.be/dqN9UtAWajI https://youtu.be/ewgNMNT5T5A https://youtu.be/rkIGKr0pXdM https://media2.picsearch.com/is?v2btk4yxFVDZM6zZ3zmbLVJdRjGAVnLGTajawY1keL0&height=255
 
 ## Refernce
-(1)this information is collected from instruble website
-(2)
+(1)this information is collected from instruble website <www.instructable.com>
+(2)this idea ia taken from youn tube
+(3)Information from google<https://tech.treebo.com/how-a-bot-is-helping-us-solve-a-very-human-problem-b5a213...>
