@@ -151,8 +151,8 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
  SL. NO|PARTS USED|MECHANISM|LINKS|
  ------|----------|---------|-----|
 1|axle wheel is a mechanical type |controlled rotational motion|www.softschool.com|
-2|ball bearing is a mechanical type|controlling the friction |htttp://www.astbearings.com|
-3|servo is a mechanical type|it is helps in rotational motion|http:www.pololu.com|
+2|ball bearing is a mechanical type|controlling the friction |http://www.astbearings.com|
+3|servo is a mechanical type|it is helps in rotational motion|http://www.pololu.com|
 
 
 ## RELATED LINKS
