@@ -32,12 +32,12 @@
 ## EXISTING SOLUTIONS
 
 * There are many beetle bots which are prepared by various experts
-   that are capable of movement and changing direction(1)
-https://youtu.be/35iy8OrhG7Y
+   that are capable of movement and changing direction on there own.(1)
 
-* Not only the the beetle bots,there are also many insect bots which are made by  several pepole can be seen in these day .
+
+* Not only the the beetle bots,there are also many insect bots which are made by  several pepole can be seen in these day 
 for example:spider bot(2)
-https://youtu.be/-vVblGlIMgw
+
 
 * Now a days we can see the insects that utilizes the solar energy for their functions(3)
 https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&height=192
@@ -71,16 +71,12 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 
 ### 2. PAPER CLIPS:
 
-![](http://res.freestockphotos.biz/pictures/17/17793-blue-paper-clips-pv.jpg)
-
   There are two types of cLips
 * It can be of 2 feets of wire around 22/24 gauge size.
 * The overall heat shrinks that will fit over the motor shraft .
 * It will fit over the terminal connector.
 
 ### 3. PLASTIC PEARLS:
-
-![PLASTIC PEARL](https://www.maxpixel.net/static/photo/1x/Countless-Color-Colorful-Mess-Chain-Small-Beads-1288195.jpg)
 
 * It is used for the making the making the eyes of the robot.
 * It is used to make design the shell of the robot.
@@ -96,15 +92,12 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 
 ### 5. SPDT SWICH:
 
-![SPDT SWITCH](https://upload.wikimedia.org/wikipedia/commons/0/0f/TRS_and_TRRS.jpg)
-
 * The main purpose of using this switch is to it can serve different connection in the single switch.
 * We can connect all the connection to this swich soo that we can serve the function.
 * It easily helps in the flow of electricity through the switch.
 
 ### 6. 6X BICYCLE SPOKES:
 
-![6X BICYCLE SPOKES](https://www.publicdomainpictures.net/pictures/40000/velka/bike-tire-spokes.jpg)
 
 
 * It is mainly used as the preparing the legs and hands of the robot.
@@ -113,15 +106,11 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 
 ### 7. SHARP SCISSOR BLADES:
 
-![SHARP SCISSOR BLADES](https://www.publicdomainpictures.net/pictures/100000/velka/blades-of-a-pair-of-scissors.jpg)
-
  * These blades are used for the cutting purposes.
 * These blades are kept infront the mouth of the robot so that it can cut the things easily.
 * These blades are also used as the purpose of protection.
 
 ### 8. GLUE GUN:
-
-![GLUE GUN](https://c1.staticflickr.com/2/1498/26777076285_671f2b2166_b.jpg)
 
 * It will extend the shell of the robot .
 * It will helps to fit the paper clips.
