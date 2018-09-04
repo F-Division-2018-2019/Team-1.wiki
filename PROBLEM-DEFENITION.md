@@ -1,6 +1,6 @@
 ## Introduction
-* ### Need statement - making a bug bot 
-* ### Designers - Amrut R Putani(605), Chinmay M Chabbi (623),Manjunath K Korannavar(631),Ranjit Singh 
+* ### Need statement  - Making a bug bot 
+* ### Designers - Amrut R Putani(605), Chinmay M Chabbi (623),Manjunath K Korannavar(631),Ranjit Singh(653)
 * ### Client - Madhu Asundi madam
 Sl.no|Questions|The questions help the designer to|Answers|
 -----|---------|----------------------------------|-------|
