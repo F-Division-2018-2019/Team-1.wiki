@@ -31,11 +31,11 @@
 
 ## EXISTING SOLUTIONS
 
-* Thier are many beetle bot are prepared by various experts
-many people prepared beetle bots that are capable of movememt and changing direction(1)
+* There are many beetle bots which are prepared by various experts
+   that are capable of movement and changing direction(1)
 https://youtu.be/35iy8OrhG7Y
 
-* Not only the the beetle bots also many insect bot are made by  several pepole can be seen in these day .
+* Not only the the beetle bots,there are also many insect bots which are made by  several pepole can be seen in these day .
 for example:spider bot(2)
 https://youtu.be/-vVblGlIMgw
 
@@ -43,7 +43,7 @@ https://youtu.be/-vVblGlIMgw
 https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&height=192
 
 
-## RAW MATERIALS USED
+## RAW MATERIALS USED(4)
 
 * 1.5v motors 
 * Paper clips
@@ -58,7 +58,7 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 
 
 ***
-## USE OF MATERIALS IN THE MODEL
+## USE OF MATERIALS IN THE MODEL(5)
 
 ### 1. 1.5V MOTORS:
 
@@ -166,3 +166,6 @@ https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAA
 (1)this information is collected from instruble website <www.instructable.com>
 (2)this idea ia taken from youn tube
 (3)Information from google<https://tech.treebo.com/how-a-bot-is-helping-us-solve-a-very-human-problem-b5a213...>
+(4)this resource is collected from you tube
+(5)information from internet
+(6)experties guidence
