@@ -31,17 +31,12 @@
 
 ## EXISTING SOLUTIONS
 
-* There are many beetle bots which are prepared by various experts
-   that are capable of movement and changing direction on there own.(1)
+* Spider robot:
+many spider bots are prepared by various people are utilized in these days(8)
 
+* House fly bot :
 
-* Not only the the beetle bots,there are also many insect bots which are made by  several pepole can be seen in these day 
-for example:spider bot(2)
-
-
-* Now a days we can see the insects that utilizes the solar energy for their functions(3)
-https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&height=192
-
+* Simple beetle bot:
 
 ## RAW MATERIALS USED(4)
 
@@ -158,3 +153,4 @@ https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAA
 (4)this resource is collected from you tube
 (5)information from internet
 (6)experties guidence
+(8)https://img2.cgtrader.com/items/693284/2425a752f5/large/spiderbot-3d-model-low-poly-animated-rigged-fbx-blend.png
