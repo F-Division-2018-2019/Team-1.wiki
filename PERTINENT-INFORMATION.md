@@ -32,11 +32,11 @@
 ## EXISTING SOLUTIONS
 
 * Thier are many beetle bot are prepared by various experts
-many people prepared beetle bots that are capable of movememt and changing direction
+many people prepared beetle bots that are capable of movememt and changing direction(1)
 https://youtu.be/35iy8OrhG7Y
 
 * Not only the the beetle bots also many insect bot are made by  several pepole can be seen in these day .
-for example:spider bot
+for example:spider bot(2)
 https://youtu.be/-vVblGlIMgw
 
 * Now a days we can see the insects that utilizes the solar energy for their functions
@@ -161,3 +161,7 @@ https://media4.picsearch.com/is?MoyJuwWk1c7uTZxFOnukRtn649POjQs0o1pHfzja4ZM&heig
 ## RELATED LINKS
 
 https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAAhwGhF8 https://youtu.be/lTZbv0zsZb0 https://youtu.be/2DvZXE5rFmg https://youtu.be/QcIiINAPpe4 https://youtu.be/8H4Y1TF4p4c https://youtu.be/bkgLizE5CxQ https://youtu.be/n2c58fPgc-I https://youtu.be/kjoz72SVVys https://youtu.be/fPLnUEI9Mf4 https://youtu.be/s6X6d-RXNps https://youtu.be/Wv1-eW0_AVE https://youtu.be/dqN9UtAWajI https://youtu.be/ewgNMNT5T5A https://youtu.be/rkIGKr0pXdM https://media2.picsearch.com/is?v2btk4yxFVDZM6zZ3zmbLVJdRjGAVnLGTajawY1keL0&height=255
+
+## Refernce
+(1)this information is collected from instruble website
+(2)
