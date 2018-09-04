@@ -1,1 +1,1 @@
-There are many other 
+* There are many other beetle bots made by many other people which does not support grass cutting 
