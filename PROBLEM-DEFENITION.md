@@ -1,20 +1,19 @@
 ## Introduction
-* ### Need statement  - Making a bug bot 
-* ### Designers - Amrut R Putani(605), Chinmay M Chabbi (623),Manjunath K Korannavar(631),Ranjit Singh(653)
-* ### Client - Madhu Asundi madam
-Sl.no|Questions|The questions help the designer to|Answers|
------|---------|----------------------------------|-------|
-01|How the model should look like?|Objective|very attractive|
-02|How the model should interact with environment ?|Objective|Eco friendly|
-03|What is the aim of the model?|Objective|Clear appearance of characters|
-04|should it be manual or automatic|Objective|Manual|
-05|what does the prominent thing the model is capable for?|objective|Capable of carryingsecret information|
-05|what should be the size of the beetle?|Constraint|8,8,8 cm in lenght,bredth,height respectively|
-06|what should be the cost of the model?|Constraint|Within Rs.4000|
-07|How many different colours should it be made up of?|Constraint|Minimum 3 colours|
-08|What must be the weight of the beetle?|Constraint|Within 1.5 kg|
-09|Is it used for grass cutting process? |Function|Yes used for grass cutting|
-10|what motions should it perform?|Function|Forward and backward movement|
+`* ### Need statement  - Making a bug bot `
+`* ### Designers - Amrut R Putani(605), Chinmay M Chabbi (623),Manjunath K Korannavar(631),Ranjit Singh(653)`
+`* ### Client - Madhu Asundi mad`am
+Sl.no|Questions to the client|Answers|O/F/C|
+-----|-----------------------|-------|-----|
+01|How the model should look like?|Very attractive|Objective|
+03|How does it physically look like?|It should morphologically resembles the natural beetle|objective|
+04|How does the working of the model is controlled?|Remote control|Objective|
+05|what does the prominent thing the model is capable for?|Capable of carrying secret information|
+05|what should be the size of the beetle?|Constraint|8,8,8 cm in lenght,bredth,height respectively|Objective|
+06|what should be the cost of the model?|Within Rs.4000|Constraint|
+07|How many different colours should it be made up of?|Minimum 3 colours|Constraint|
+08|What must be the weight of the beetle?|Within 1.5 kg|Constraint|
+09|Is it used for grass cutting process? |Yes used for grass cutting|Function|
+10|what motions should it perform?|Forward and backward movement|Function|
 
 Identify the Client's objectives
 Step 1:Prepare a list of design objectives
