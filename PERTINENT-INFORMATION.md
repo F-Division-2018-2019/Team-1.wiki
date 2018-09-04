@@ -17,7 +17,7 @@
 
 ## SOURCES OF INFORMATION
  
-### #  The sources are as follows :
+###  The sources are as follows :
 * Youtube videos 
 * Online websites
 * Books
