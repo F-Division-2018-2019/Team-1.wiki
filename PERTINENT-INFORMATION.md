@@ -35,8 +35,10 @@
 many spider bots are prepared by various people are utilized in these days(8)
 
 * House fly bot :
+these are very attractive and can be easily made(7)
 
 * Simple beetle bot:
+
 
 ## RAW MATERIALS USED(4)
 
@@ -93,8 +95,6 @@ many spider bots are prepared by various people are utilized in these days(8)
 
 ### 6. 6X BICYCLE SPOKES:
 
-
-
 * It is mainly used as the preparing the legs and hands of the robot.
 * These spokes can easily movable so that we can use for the function of moving.
 * These spokes are very smooth soit can easily serve the moving function.
@@ -141,10 +141,20 @@ many spider bots are prepared by various people are utilized in these days(8)
 2|ball bearing is a mechanical type|controlling the friction |http://www.astbearings.com|
 3|servo is a mechanical type|it is helps in rotational motion|http://www.pololu.com|
 
+## INFORMATION COLLECTED BY VARIOUS SOURCES
+SL NO|COMPONENTS OR PARTS USED|MECHANISM/WORKING|LINKS|
+-----|------------------------|-----------------|-----|
+     |Electronics|mechanical|
+1|1.5v motor|legs|whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://youtu.be/V5SXZHqK6DQ
+2|electric swicth|upper body|. Working Principle: It is just like a SPDT(Single Pole Double Throw) switch which has 3 contacts|https://youtu.be/XYoFirooWMk|
+3|wires|connections|kirchoffs law|https://youtu.be/3uNFWW19crs|
 
 ## RELATED LINKS
 
 https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAAhwGhF8 https://youtu.be/lTZbv0zsZb0 https://youtu.be/2DvZXE5rFmg https://youtu.be/QcIiINAPpe4 https://youtu.be/8H4Y1TF4p4c https://youtu.be/bkgLizE5CxQ https://youtu.be/n2c58fPgc-I https://youtu.be/kjoz72SVVys https://youtu.be/fPLnUEI9Mf4 https://youtu.be/s6X6d-RXNps https://youtu.be/Wv1-eW0_AVE https://youtu.be/dqN9UtAWajI https://youtu.be/ewgNMNT5T5A https://youtu.be/rkIGKr0pXdM https://media2.picsearch.com/is?v2btk4yxFVDZM6zZ3zmbLVJdRjGAVnLGTajawY1keL0&height=255
+## DIRECT SOLUTIONS
+* 
+
 
 ## Refernce
 (1)this information is collected from instruble website <www.instructable.com>
@@ -153,4 +163,5 @@ https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAA
 (4)this resource is collected from you tube
 (5)information from internet
 (6)experties guidence
+(7)https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwi30v7hoKHdAhWRbisKHYcvCDUQjRx6BAgBEAU&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbpISq6RRdMk&psig=AOvVaw2scW9K1jLu8gqr8uF96zGb&ust=1536147295841758
 (8)https://img2.cgtrader.com/items/693284/2425a752f5/large/spiderbot-3d-model-low-poly-animated-rigged-fbx-blend.png
