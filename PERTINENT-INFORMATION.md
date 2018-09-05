@@ -133,7 +133,6 @@ these are very attractive and can be easily made(7)
 ## INFORMATION COLLECTED BY VARIOUS SOURCES
 SL NO|COMPONENTS OR PARTS USED|MECHANISM/WORKING|LINKS|
 -----|------------------------|-----------------|-----|
-     |Electronics|mechanical|
 1|1.5v motor|legs|whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://youtu.be/V5SXZHqK6DQ
 2|electric swicth|upper body|. Working Principle: It is just like a SPDT(Single Pole Double Throw) switch which has 3 contacts|https://youtu.be/XYoFirooWMk|
 3|wires|connections|kirchoffs law|https://youtu.be/3uNFWW19crs|
