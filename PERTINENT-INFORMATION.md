@@ -131,21 +131,22 @@ these are very attractive and can be easily made(7)
 3|servo is a mechanical type|it is helps in rotational motion|http://www.pololu.com|
 
 ## INFORMATION COLLECTED BY VARIOUS SOURCES
-SL NO|COMPONENTS OR PARTS USED|MECHANISM/WORKING|LINKS|
------|------------------------|-----------------|-----|
-1|1.5v motor|legs|whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://youtu.be/V5SXZHqK6DQ
-2|electric swicth|upper body|. Working Principle: It is just like a SPDT(Single Pole Double Throw) switch which has 3 contacts|https://youtu.be/XYoFirooWMk|
-3|wires|connections|kirchoffs law|https://youtu.be/3uNFWW19crs|
+SL NO|COMPONENTS OR PARTS USED (MECHANICAL/ELECTRICAL)|MECHANISM/WORKING|LINKS|
+-----|------------------------------------------------|-----------------|-----|
+1|1.5v motor-legs (Mechanical)|whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://youtu.be/V5SXZHqK6DQ
+2|Electric switch-upper body (Electrical)|. Working Principle: It is just like a SPDT(Single Pole Double Throw) switch which has 3 contacts|https://youtu.be/XYoFirooWMk|
+3|Wires:connections (Electrical)|kirchoff's law|https://youtu.be/3uNFWW19crs|
 
 ## RELATED LINKS
 
 https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAAhwGhF8 https://youtu.be/lTZbv0zsZb0 https://youtu.be/2DvZXE5rFmg https://youtu.be/QcIiINAPpe4 https://youtu.be/8H4Y1TF4p4c https://youtu.be/bkgLizE5CxQ https://youtu.be/n2c58fPgc-I https://youtu.be/kjoz72SVVys https://youtu.be/fPLnUEI9Mf4 https://youtu.be/s6X6d-RXNps https://youtu.be/Wv1-eW0_AVE https://youtu.be/dqN9UtAWajI https://youtu.be/ewgNMNT5T5A https://youtu.be/rkIGKr0pXdM https://media2.picsearch.com/is?v2btk4yxFVDZM6zZ3zmbLVJdRjGAVnLGTajawY1keL0&height=255
+
 ## DIRECT SOLUTIONS
-* there many existing solutions but none of them cannot perform the main function of beetle
-   that is grass cutting or bitting of leaf
-* in our model our main intention is to perform the main function of beetle 
-   our beetle bot will be capable of bitting
-* since our bot looks very natural we can use it for transport simple things like pendrive secreatly 
+* There are many existing solutions but none of them cannot perform the main function of beetle
+   that is grass cutting or biting of leaf
+* In our model our main intention is to perform the main function of beetle 
+   our beetle bot will be capable of biting
+* Since our bot looks very natural we can use it for transport simple things like pendrive secretly 
 
 
 ## Refernce
