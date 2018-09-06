@@ -20,6 +20,15 @@
 
 ## EXISTING SOLUTIONS
 
+* Snake bot: 
+Snake bot are very attractive in nature.Snake bot can use their many internal degrees of freedom to thread through tightly packed volumes accessing locations that people and machinery otherwise cannot use.
+
+* Butter fly bot:
+It is a bot worm, whose main purpose is to allow its creator to use the computer as a zombie, so that it can receive instructions without user’s awareness. Some of the commands it can receive are: to download and run malware in the computer and to update the bot. It spreads through removable drives, via MSN Messenger and P2P programs
+
+*  RoboScorpian :Robo-scorpions are very fast and extremely resistant to most damage. Pulse weapons are less effective against them compared to other robots. The X-42 giant robo-scorpion is a special model adorned with Saturnite armor plating, making it virtually impervious to small arms fire, but is vulnerable against pulse weapons.
+
+
 * Spider robot:
 many spider bots are prepared by various people are utilized in these days(8)
 
@@ -136,6 +145,10 @@ SL NO|COMPONENTS OR PARTS USED (MECHANICAL/ELECTRICAL)|MECHANISM/WORKING|LINKS|
 1|1.5v motor-legs (Mechanical)|whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force|https://youtu.be/V5SXZHqK6DQ
 2|Electric switch-upper body (Electrical)|. Working Principle: It is just like a SPDT(Single Pole Double Throw) switch which has 3 contacts|https://youtu.be/XYoFirooWMk|
 3|Wires:connections (Electrical)|kirchoff's law|https://youtu.be/3uNFWW19crs|
+4|gear motor(electrical)|A gear motor is a specific type of electrical motor that is designed to produce high torque while maintaining a low horsepower, or low speed, motor outpu|https://youtu.be/UfMYE5yHr3w|
+ 5|AA battery holder(machanical)|battery holder is one or more compartments or chambers for holding a battery. For dry cells, the holder must also make electrical contact with the battery terminals. For wet cells, cables are often connected to the battery terminals, as is found in automobiles or emergency lighting equipment.|https://youtu.be/VCtCtkP9nBk|
+6|SPDT swicthmain (electrical)| its main function to join the connectionds|https://youtu.be/DjrdhnxInUA|
+
 
 ## RELATED LINKS
 
