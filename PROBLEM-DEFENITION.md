@@ -70,6 +70,8 @@ Rank the objectives in order of decreasing value of importance and the list is
 
  4.  within 1.5 kg
 
+ 5.it can capable to carry the object upto 5cm size.
+
 ##  problem defenition version 1.2
 
 
