@@ -22,20 +22,22 @@
 
 * Snake bot: 
 Snake bot are very attractive in nature.Snake bot can use their many internal degrees of freedom to thread through tightly packed volumes accessing locations that people and machinery otherwise cannot use.
+![SNAKE BOT](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/SnakeBot3.jpg/800px-SnakeBot3.jpg)
 
 * Butter fly bot:
-It is a bot worm, whose main purpose is to allow its creator to use the computer as a zombie, so that it can receive instructions without user’s awareness. Some of the commands it can receive are: to download and run malware in the computer and to update the bot. It spreads through removable drives, via MSN Messenger and P2P programs
+It is a bot worm, whose main purpose is to allow its creator to use the computer as a zombie, so that it can receive instructions without user’s awareness. Some of the commands it can receive are: to download and run malware in the computer and to update the bot. It spreads through removable drives, via MSN Messenger and P2P programs.
+
 
 *  RoboScorpian :Robo-scorpions are very fast and extremely resistant to most damage. Pulse weapons are less effective against them compared to other robots. The X-42 giant robo-scorpion is a special model adorned with Saturnite armor plating, making it virtually impervious to small arms fire, but is vulnerable against pulse weapons.
-
+![ROBOSCORPION](https://cdn.pixabay.com/photo/2017/10/22/16/38/scorpio-2878338_960_720.png)
 
 * Spider robot:
 many spider bots are prepared by various people are utilized in these days(8)
+![SPIDERROBOT](https://cdn.pixabay.com/photo/2016/08/23/18/50/spider-1615195_960_720.png)
 
 * House fly bot :
 these are very attractive and can be easily made(7)
-
-* Simple beetle bot:
+![HOUSE FLY BOT](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Book_of_monsters_%281914%29_%2819776437874%29.jpg/800px-Book_of_monsters_%281914%29_%2819776437874%29.jpg)
 
 
 ## RAW MATERIALS USED(4)
@@ -156,7 +158,7 @@ https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAA
 
 ## DIRECT SOLUTIONS
 * There are many existing solutions but none of them cannot perform the main function of beetle
-   that is grass cutting or biting of leaf
+   that is grass biting of leaf
 * In our model our main intention is to perform the main function of beetle 
    our beetle bot will be capable of biting
 * Since our bot looks very natural we can use it for transport simple things like pendrive secretly 
