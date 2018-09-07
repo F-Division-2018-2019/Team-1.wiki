@@ -22,11 +22,10 @@ Step 1:Prepare a list of design objectives
 
 Sl.no|objectives|
 -----|----------|
-01|Morphological resemblance with natural beetle|
-02|Very attractive|
-03|Remotelly controlled| 
-04|carry the secret information| 
-05|Transportable|
+01|Morphological resemblance with natural beetle.
+02|Remotelly controlled| 
+03|carry the secret information| 
+04|Transportable|
 
 Priorize the identified design objectives 
 priority among various objectives is set through a technique called Pair-wise comparison chart(PCC)
