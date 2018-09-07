@@ -1,7 +1,7 @@
 ## Introduction
-* ### Need statement  - Making a bug bot `
+* ### Need statement  - Making a bug bot 
 * ### Designers - Amrut R Putani(605), Chinmay M Chabbi (623), Manjunath K Korannavar(631), Ranjit Singh(653)
-* ### Client - Madhu Asundi madam
+* ### Client - Madhu Asundi 
 
 Sl.no|Questions to the client|Answers|O/F/C|
 -----|-----------------------|-------|-----|
@@ -80,11 +80,11 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 ##  1.3 Establish functios
 
- 1. Grass cutting which is its basic function
+ 1. Grass biting which is its basic function
 
  2. Forward and backward movement
  
 
 
 ##  Problem defenition version 1.3
-* Prepare a bug bots through which you can show the audience the basic features of various insects.The model should morphologically resemble with the natural beetle which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is remote controlled and it should be easily transportable.The size of the beetle should be of 8,8,8 cm in lenght ,bredth and height dimensions respectively and cost of the model should be within 4000.The beetle should be made up of minimum 3 colours so that people can understand the fascinating feature of the beetle and it should weigh within 1.5 kg so that it can be easily carriable.The robotic model should be capable of grass cutting as it is its basic function for living and it should possess forward and backward movements. 
+* Prepare a bug bots through which you can show the audience the basic features of various insects.The model should morphologically resemble with the natural beetle which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is remote controlled and it should be easily transportable.The size of the beetle should be of 8,8,8 cm in lenght ,bredth and height dimensions respectively and cost of the model should be within RS.4000.The beetle should be made up of minimum 3 colours so that people can understand the fascinating feature of the beetle and it should weigh within 1.5 kg so that it can be easily carriable.The robotic model should be capable of grass biting as it is its basic function for living and it should possess forward and backward movements. 
