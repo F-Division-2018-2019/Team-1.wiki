@@ -161,7 +161,7 @@ https://youtu.be/35iy8OrhG7Y https://youtu.be/lasxmmkdGLs https://youtu.be/VrGAA
    that is grass biting of leaf
 * In our model our main intention is to perform the main function of beetle 
    our beetle bot will be capable of biting
-* Since our bot looks very natural we can use it for transport simple things like pendrive secretly 
+* Since our bot looks very natural we can use it for carrying secret information 
 
 
 ## Refernce
