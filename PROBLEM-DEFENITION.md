@@ -7,14 +7,14 @@ Sl.no|Questions to the client|Answers|O/F/C|
 -----|-----------------------|-------|-----|
 01|How the model should look like?|Very attractive|Objective|
 02|How does it physically look like?|It should morphologically resembles the natural beetle|objective|
-03|How does the working of the model is controlled?|Remote control|Objective|
+03|How does the working of the model is controlled?|Remotelly control|Objective|
 04|what does the prominent thing the model is capable for?|Capable of carrying secret information|Objective|
 05|should the model be transportable?|Yes it should be transportable|Objective|
 05|what should be the size of the beetle?|8,8,8 cm in lenght,bredth,height respectively|Constraint|
 06|what should be the cost of the model?|Within Rs.4000|Constraint|
 07|How many different colours should it be made up of?|Minimum 3 colours|Constraint|
 08|What must be the weight of the beetle?|Within 1.5 kg|Constraint|
-09|Is it used for grass Biting process? |Yes used for grass Biting|Function|
+09|Is it used for Biting process? |Yes used for Biting|Function|
 10|what motions should it perform?|Forward and backward movement|Function|
 
 Identify the Client's objectives
@@ -24,7 +24,7 @@ Sl.no|objectives|
 -----|----------|
 01|Morphological resemblance with natural beetle|
 02|Very attractive|
-03|Remote controlled| 
+03|Remotelly controlled| 
 04|carry the secret information| 
 05|Transportable|
 
@@ -47,7 +47,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
  3.Very attractive
 
- 4.Remote controlled
+ 4.Remotelly controlled
 
  5.Transportable
 
@@ -78,11 +78,12 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 
 
-##  1.3 Establish functios
+##  1.3 Establish functions
+ 1. biting which is its basic function.
 
- 1. Grass biting which is its basic function
+ 2. Forward and backward movement.
 
- 2. Forward and backward movement
+ 3.it can be carry the materials secreatly.
  
 
 
