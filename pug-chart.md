@@ -2,12 +2,12 @@ Assigning weightage for the stated objectives
 
 Objectives|Weightage|
 ----------|---------|
-Morphological resemblance|
-Secret information|
-Very attractive|
-Remotely controlled|
-Transportable|
-Cost|
+Morphological resemblance|9|
+Secret information|7|
+Very attractive|6|
+Remotely controlled|5|
+Transportable|4|
+Cost|3|
 
 
 
