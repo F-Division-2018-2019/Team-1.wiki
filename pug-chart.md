@@ -15,12 +15,12 @@ PUGH CHART
 
 Objectives|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 ----------|-------------|-------------|-------------|-------------|
-Morphological resemblance|-|9|0|+|
-Secret information|+|8|++|0|
-Very attractive|-|7|0|+|
+Morphological resemblance|+|9|+|0|
+Secret information|0|8|+|0|
+Very attractive|0|7|-|-|
 Remotely controlled|0|6|++|-|
-Transportable|+|5|0|+|
-Cost|+|4|0|+|
+Transportable|0|5|-|+|
+Cost|0|4|-|-|
 +Score|17||28|21|
 -Score|16||7|6|
 Total|1||21|15|
