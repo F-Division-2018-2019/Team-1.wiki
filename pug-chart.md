@@ -21,9 +21,9 @@ Very attractive|0|7|-|-|
 Remotely controlled|0|6|++|-|
 Transportable|0|5|-|+|
 Cost|0|4|-|-|
-+Score|17||28|21|
--Score|16||7|6|
-Total|1||21|15|
++Score|09||29|05|
+-Score|00||16|17|
+Total|09||13|-12|
 
 The Best Concept selected is
 
