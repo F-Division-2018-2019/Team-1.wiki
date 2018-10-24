@@ -1,3 +1,21 @@
-## sl.no|name of the|materials with which |Description about|Quantity required|fabrication process if needed|
-##        material    the part is made       the part
---------|-----------|---------------------|-----------------|-----------------|-----------------------------|
+|Sl.no|Name of the material|Materials with which the part is made up of|Description about the parts|Quantity required|Fabrication process if needed|
+|-------|-|-|-|-|-|
+|1|Body(sphere)|plastic or fibre|15x10x8(cm)|1|shaping,cutting|
+|2|Clamp|plastic||3||
+|3|Blades|acrylic sheet\plastic|2cm in length,0.9cm in width|2|cutting ,bending|
+|4|Reserviour|metal sheet|6x3x3(cm)|1|cutting|
+|5|Gear wheels|plastic|1(cm of radius)|9||
+|6|Cuboid|metal sheet||2|cutting,shaping|
+|7|Circular metal strips|metal|9(cm)|3|cutting|
+|8|Motor||12v,10rpm|2||
+|9|One way tape||20x9(cm)|||
+|10|Adapter||12v|1||
+|11|Links|plastic|3(cm)|10||
+|12|Nuts |metal|1(cm)|10||
+|13|Bolts|metal||10||
+|14|IR Sensor|||2||
+|15|Connecting wires|||30|cutting|
+|16|Micro servo motor||5gm-cm,360|1|
+|17|Micro controller|arduino mega|AT2560|1||
+|18|Motor driver||L298N|1||
+
