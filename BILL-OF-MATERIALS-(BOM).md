@@ -19,3 +19,7 @@
 |17|Micro controller|arduino mega|AT2560|1||
 |18|Motor driver||L298N|1||
 
+
+
+![](https://user-images.githubusercontent.com/42731291/47646046-b734c180-db98-11e8-9633-5e54d370ada0.png)
+
