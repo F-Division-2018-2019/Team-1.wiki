@@ -25,5 +25,5 @@ Cost|0|4|-|-|
 -Score|00||16|17|
 Total|09||13|-12|
 
-The Best Concept selected is
+The Best Concept selected is design 3
 
