@@ -2,7 +2,7 @@
 
 90% of the whole world is covered by the insects,it is mainly due to thier salient features. They play very important role in balancing the earth's environment.Insect behaviours have become the inspiration in robotic field.Hence study of these insects costs a lot.So these are to be well protected to help the next generation.Museums are the best places to protect the insects and plays an important role in education system.
 
-![BEETLE](https://c.pxhere.com/photos/a6/c6/beetle_lucanus_cervus_stag_beetle_escanyapolls_shadow_threat_coleoptera-575818.jpg!d)
+![BEETLE](https://c.pxhere.com/photos/a6/c6/beetle_lucanus_cervus_stag_beetle_escanyapolls_shadow_threat_coleoptera-575818.jpg!d)     [fig 1]
                              
  In the same way the insect "BEETLE" also plays an very important role in the ecosystem and they has to be studied.Beetle is very common insects which is present in our surroundings.So knowing and study about the beetle is very necessary for the people. Now we are here to introduce the robotic model of the beetle.Through this model we are going to execute salient features of beetle.Here we are going to prepare the beetle in such a way that it appears to be realistic. In the sense in this model we are going to present the salient and different characteristics of the beetle.Here we are choosing robotic model so that people can understand easily and accurately and people can understand in a realistic way.The machines we are building here is cost efficient and affordable easily.Through this model the people can understand the two life stages of the beetLe
 
@@ -22,22 +22,22 @@
 
 * Snake bot: 
 Snake bot are very attractive in nature.Snake bot can use their many internal degrees of freedom to thread through tightly packed volumes accessing locations that people and machinery otherwise cannot use.
-![SNAKE BOT](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/SnakeBot3.jpg/800px-SnakeBot3.jpg)
+![SNAKE BOT](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/SnakeBot3.jpg/800px-SnakeBot3.jpg)    [fig 2]
 
 * Butter fly bot:
 It is a bot worm, whose main purpose is to allow its creator to use the computer as a zombie, so that it can receive instructions without user’s awareness. Some of the commands it can receive are: to download and run malware in the computer and to update the bot. It spreads through removable drives, via MSN Messenger and P2P programs.
 
 
 *  RoboScorpian :Robo-scorpions are very fast and extremely resistant to most damage. Pulse weapons are less effective against them compared to other robots. The X-42 giant robo-scorpion is a special model adorned with Saturnite armor plating, making it virtually impervious to small arms fire, but is vulnerable against pulse weapons.
-![ROBOSCORPION](https://cdn.pixabay.com/photo/2017/10/22/16/38/scorpio-2878338_960_720.png)
+![ROBOSCORPION](https://cdn.pixabay.com/photo/2017/10/22/16/38/scorpio-2878338_960_720.png)   [fig 3]
 
 * Spider robot:
 many spider bots are prepared by various people are utilized in these days(8)
-![SPIDERROBOT](https://cdn.pixabay.com/photo/2016/08/23/18/50/spider-1615195_960_720.png)
+![SPIDERROBOT](https://cdn.pixabay.com/photo/2016/08/23/18/50/spider-1615195_960_720.png)  [fig 4]
 
 * House fly bot :
 these are very attractive and can be easily made(7)
-![HOUSE FLY BOT](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Book_of_monsters_%281914%29_%2819776437874%29.jpg/800px-Book_of_monsters_%281914%29_%2819776437874%29.jpg)
+![HOUSE FLY BOT](https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Book_of_monsters_%281914%29_%2819776437874%29.jpg/800px-Book_of_monsters_%281914%29_%2819776437874%29.jpg)  [fig 5]
 
 
 ## RAW MATERIALS USED(4)
@@ -81,7 +81,7 @@ these are very attractive and can be easily made(7)
 
 ### 4. SIMPLE SWITCH:
 
-![SIMPLE SWITCH](http://www.ossmann.com/images/ethernet.jpeg)
+![SIMPLE SWITCH](http://www.ossmann.com/images/ethernet.jpeg)   [fig 6]
 
 * The purpose of using this is to join the all the connection of the robot
 * By the simple switch we can connect very easily.
@@ -114,7 +114,7 @@ these are very attractive and can be easily made(7)
 
 ### 9. GEAR MOTOR:
 
-![GEAR MOTOR](https://modellbahnmarkt24.de/images/product_images/popup_images/163791_0.jpg)
+![GEAR MOTOR](https://modellbahnmarkt24.de/images/product_images/popup_images/163791_0.jpg)  [fig 7]
 
 * It is mainly helps in attaching all the small rods in the robot.
 * It helps in doing the other function of the robot.
@@ -122,7 +122,7 @@ these are very attractive and can be easily made(7)
 
 ### 10. AA BATTERY HOLDER:
 
-![AA BATERY HOLDER](https://upload.wikimedia.org/wikipedia/commons/5/56/6x_AA_battery_holder_with_DC_plug.jpg)
+![AA BATERY HOLDER](https://upload.wikimedia.org/wikipedia/commons/5/56/6x_AA_battery_holder_with_DC_plug.jpg)   [fig 8]
 
 * It consist of 2 battery.
 * The main function of this is to helps in supply of the power.
