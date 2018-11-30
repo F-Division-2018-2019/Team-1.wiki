@@ -1,6 +1,6 @@
 ## Introduction
 * ### Need statement  - Making a bug bot 
-* ### Designers - Amrut R Putani(605), Chinmay M Chabbi (623), Manjunath K Korannavar(631), Ranjit Singh(653)
+* ### Designers -  Manjunath K Korannavar(631), Vinayaksingh(653),Amrut R Putani(605), Chinmay M Chabbi (623),
 * ### Client - Madhu Asundi 
 
 Sl.no|Questions to the client|Answers|O/F/C|
@@ -10,7 +10,7 @@ Sl.no|Questions to the client|Answers|O/F/C|
 03|How does the working of the model is controlled?|Remotelly control|Objective|
 04|what does the prominent thing the model is capable for?|Capable of carrying secret information|Objective|
 05|should the model be transportable?|Yes it should be transportable|Objective|
-05|what should be the size of the beetle?|8,8,8 cm in lenght,bredth,height respectively|Constraint|
+05|what should be the size of the beetle?|30,30,15 cm in lenght,bredth,height respectively|Constraint|
 06|what should be the cost of the model?|Within Rs.4000|Constraint|
 07|How many different colours should it be made up of?|Minimum 3 colours|Constraint|
 08|What must be the weight of the beetle?|Within 1.5 kg|Constraint|
@@ -52,7 +52,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 ##   Problem defenition version 1.1
 
-* Prepare a bug bots through which you can show the audience the basic features of various insects.The model should morphologically resemble with the natural beetle which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is remote controlled and it should be easily transportable.
+* Design a bug bot which should morphologically resemble with the natural beetle which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is remote controlled and it should be easily transportable.
 
 
 
@@ -74,7 +74,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 ##  problem defenition version 1.2
 
 
-* Prepare a bug bots through which you can show the audience the basic features of various insects.The model should morphologically resemble with the natural beetle which is capable of carrying the secret information which is a modern aspect and the  robotic model of an insect is remote controlled and it should be easily transportable.The size of the beetle should be of 8,8,8 cm in lenght,height,bredth dimensions respectively and cost of the model should be within Rs.4000.The beetle should be made up of minimum 3 colours so that people can understand the fascinating feature of the beetle and it should weigh within 1.5 kg so that it can be easily carriable.
+* Design a bug bot which morphologically resemble with the natural beetle which is capable of carrying the secret information and the  robotic model of an insect is remote controlled and it should be easily transportable.The size of the beetle should be of 30,30,15 cm in lenght,height,bredth dimensions respectively and cost of the model should be within Rs.4000.The beetle should be made up of minimum 2 colours and weigh within 1.5 kg so that it can be easily carriable.
 
 
 
@@ -89,4 +89,4 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 
 ##  Problem defenition version 1.3
-* Prepare a bug bot.The model should morphologically resemble with the natural beetle which is capable of carrying the secret information.The robotic model of an insect is remote controlled and it should be easily transportable.The beetle should be made up of minimum 2 colours so that people can understand the fascinating feature of the beetle and it can be easily carriable. The robotic model should be capable of  biting and it should possess forward and backward movements. 
+* Design a bug bot which should morphologically resemble with the natural beetle which is capable of carrying the secret information.The robotic model of an insect is remote controlled and it should be easily transportable.The beetle should be made up of minimum 2 colours .The size of the beetle should be of 30,30,15 cm in lenght,height,bredth dimensions respectively and cost of the model should be within Rs.4000 and weigh within 1.5 kg . The robotic model should be capable of detecting the obstacles and starts biting and it should possess forward and backward movements.  
