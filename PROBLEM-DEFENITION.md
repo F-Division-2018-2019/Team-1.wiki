@@ -15,7 +15,7 @@ Sl.no|Questions to the client|Answers|O/F/C|
 07|How many different colours should it be made up of?|Minimum 3 colours|Constraint|
 08|What must be the weight of the beetle?|Within 1.5 kg|Constraint|
 09|Is it used for Biting process? |Yes used for Biting|Function|
-10|what motions should it perform?|Forward and backward movement|Function|
+10|what motions should it perform?|Forward and backward,right and left movement|Function|
 
 Identify the Client's objectives
 Step 1:Prepare a list of design objectives
@@ -82,11 +82,11 @@ Rank the objectives in order of decreasing value of importance and the list is
 ##  1.3 Establish functions
  1. biting which is its basic function.
 
- 2. Forward and backward movement.
+ 2. Forward and backward , right and left movement.
 
  3.it can be carry the materials secreatly.
  
 
 
 ##  Problem defenition version 1.3
-* Design a bug bot which should morphologically resemble with the natural beetle which is capable of carrying the secret information.The robotic model of an insect is remote controlled and it should be easily transportable.The beetle should be made up of minimum 2 colours .The size of the beetle should be of 30,30,15 cm in lenght,height,breadth dimensions respectively and cost of the model should be within Rs.4000 and weigh within 1.5 kg . The robotic model should be capable of detecting the obstacles and starts biting and it should possess forward and backward movements.  
+* Design a bug bot which should morphologically resemble with the natural beetle which is capable of carrying the secret information.The robotic model of an insect is remote controlled and it should be easily transportable.The beetle should be made up of minimum 2 colours .The size of the beetle should be of 30,30,15 cm in lenght,height,breadth dimensions respectively and cost of the model should be within Rs.4000 and weigh within 1.5 kg . The robotic model should be capable of detecting the obstacles and starts biting and it should possess forward and backward , right and left movements.  
