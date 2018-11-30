@@ -84,7 +84,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 
  2. Forward and backward , right and left movement.
 
- 3.it can be carry the materials secreatly.
+  3.it can be carry the materials secreatly.
  
 
 
