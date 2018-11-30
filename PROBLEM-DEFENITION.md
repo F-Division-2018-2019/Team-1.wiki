@@ -74,7 +74,7 @@ Rank the objectives in order of decreasing value of importance and the list is
 ##  problem defenition version 1.2
 
 
-* Design a bug bot which morphologically resemble with the natural beetle which is capable of carrying the secret information and the  robotic model of an insect is remote controlled and it should be easily transportable.The size of the beetle should be of 30,30,15 cm in lenght,height,bredth dimensions respectively and cost of the model should be within Rs.4000.The beetle should be made up of minimum 2 colours and weigh within 1.5 kg so that it can be easily carriable.
+* Design a bug bot which morphologically resemble with the natural beetle which is capable of carrying the secret information and the  robotic model of an insect is remote controlled and it should be easily transportable.The size of the beetle should be of 30,30,15 cm in dimensions respectively and cost of the model should be within Rs.4000.The beetle should be made up of minimum 2 colours and weigh within 1.5 kg so that it can be easily carriable.
 
 
 
@@ -89,4 +89,4 @@ Rank the objectives in order of decreasing value of importance and the list is
 
 
 ##  Problem defenition version 1.3
-* Design a bug bot which should morphologically resemble with the natural beetle which is capable of carrying the secret information.The robotic model of an insect is remote controlled and it should be easily transportable.The beetle should be made up of minimum 2 colours .The size of the beetle should be of 30,30,15 cm in lenght,height,breadth dimensions respectively and cost of the model should be within Rs.4000 and weigh within 1.5 kg . The robotic model should be capable of detecting the obstacles and starts biting and it should possess movement in forward, backward , right and left directions.  
+* Design a bug bot which should morphologically resemble with the natural beetle.The robotic model of an insect is remote controlled and it should be easily transportable which is capable of carrying the secret information.The beetle should be made up of minimum 2 colours .The size of the beetle should be of 30,30,15 cm in dimensions respectively and cost of the model should be within Rs.4000 and weigh within 1.5 kg . The robotic model should be capable of detecting the obstacles and starts biting and it should possess movement in forward, backward , right and left directions.  
