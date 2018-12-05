@@ -24,3 +24,4 @@ Flow chart
 |7|Connecting wires|||30|cutting|
 |8|servo motor||5gm-cm,360|1||
 |9|Motor driver||L298N|1||
+|10|spherical ball|plastic|one of diameter 20 cm,one of diameter 9 cm|2|cutting,bending,shaping and colouring|
