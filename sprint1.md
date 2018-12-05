@@ -2,7 +2,10 @@ a) SPRINT PLANNING
 
 Electronic Circuit Diagram:
 
-![](https://user-images.githubusercontent.com/42731291/49508626-2b096e80-f8a9-11e8-82b9-538e341f74cb.png)
+![](https://user-images.githubusercontent.com/42731291/49510855-7aeb3400-f8af-11e8-83d3-9e9c4e1ad760.png)
+
+
+  BILL OF MATERIALS
 
 |Sl.no|Name of the material|Materials with which the part is made up of|Description about the parts|Quantity required|Fabrication process if needed|
 |-------|-|-|-|-|-|
@@ -33,6 +36,15 @@ Electronic Circuit Diagram:
 
 ![](blob:https://web.whatsapp.com/927dcaac-7cea-464a-a83c-f263a1c81b51)
 
+
+
+
+B. SPRINT BUILDING :
+ The above mentioned all planning phases are used to build the the model of sprint 1. The building of sprint 1 consist of 
+ DC Motors,relays,breadboard,wheels,IR sensor and constructing the body of beetle.
+
+C. SPRINT TESTING :
+In sprint 1 testing it includes the testing of DC MOTORS,relays,working of wheels  .That is the testing of movement of beetle.
 
 
 
