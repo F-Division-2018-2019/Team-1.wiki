@@ -29,6 +29,9 @@ Electronic Circuit Diagram:
 |18|Motor driver||L298N|1||
 
 
+
+FLOW CHAR
+
                                      
                      
 
