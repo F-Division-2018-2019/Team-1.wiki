@@ -25,3 +25,10 @@ Flow chart
 |8|servo motor||5gm-cm,360|1||
 |9|Motor driver||L298N|1||
 |10|spherical ball|plastic|one of diameter 20 cm,one of diameter 9 cm|2|cutting,bending,shaping and colouring|
+|11|Bluetooth module|||1||
+
+## B. SPRINT BUILDING :
+Using the above materials our bot is to be constructed,after which the bot must be capable of biting when it detects an obstacle and even if it is in motion it has to stop its motion irrespective of MIT app commands through which the bot is to remotely controlled.the above mentioned all planning phases are used to build the the model of sprint 2.
+
+## C. SPRINT TESTING :
+As above mentioned the prepared bot should be capable of detecting the obstacl and start biting the obtacle along with possessing no motion and if no obstacle is detected it must be move according to the commands obtained through MIT.
