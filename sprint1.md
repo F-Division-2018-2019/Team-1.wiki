@@ -40,10 +40,12 @@ Electronic Circuit Diagram:
 
 
 B. SPRINT BUILDING :
- The above mentioned all planning phases are used to build the the model of sprint 1. The building of sprint 1 consist of 
+ 
+The above mentioned all planning phases are used to build the the model of sprint 1. The building of sprint 1 consist of 
  DC Motors,relays,breadboard,wheels,IR sensor and constructing the body of beetle.
 
 C. SPRINT TESTING :
+
 In sprint 1 testing it includes the testing of DC MOTORS,relays,working of wheels  .That is the testing of movement of beetle.
 
 
