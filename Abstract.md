@@ -1,6 +1,6 @@
 ##  Need Of The Product:
 
-This project is based on a need of a museum which requires a bot though which they can show the audience the basic features of a beetle insect. As we know the basic feature of a beetle insect is biting and in our project the robotic model of a beetle also detect an obstacle and starts biting,it also posses movement in all directions . So here in our project we need to develop a robot/bot which shows the basic features of a Beetle.
+This project is based on a need of a museum which requires a bot though which they can show the audience the basic features of a beetle insect. As we know the basic feature of a beetle insect is biting and in our project the robotic model of a beetle also detect an obstacle and starts biting,it also posses movement in specific desired directions . So here in our project we need to develop a robot/bot which shows the basic features of a Beetle.
 
 
 ## Merits Of The Product:
