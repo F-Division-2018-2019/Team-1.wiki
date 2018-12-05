@@ -1,4 +1,4 @@
-a) SPRINT PLANNING
+a) SPRINT PLANNING:
 
 Electronic Circuit Diagram:
 
