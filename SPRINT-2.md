@@ -1,4 +1,4 @@
-sprint 2
+a)SPRINT PLANNING
 
 #Electronic Circuit Diagram:
 
