@@ -30,7 +30,11 @@ Electronic Circuit Diagram:
 
 
 
-FLOW CHAR
+FLOW CHART
+
+
+![](https://user-images.githubusercontent.com/42731291/49522654-2acf9a00-f8ce-11e8-8eed-339fa43b6002.jpeg)
+
 
                                      
                      
