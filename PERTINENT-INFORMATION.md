@@ -70,7 +70,7 @@ these are very attractive and can be easily made(7)
 
   There are two types of cLips
 * It can be of 2 feets of wire around 22/24 gauge size.
-* The overall heat shrinks that will fit over the motor shraft .
+* The overall heat shrinks that will fit over the motor shraft.
 * It will fit over the terminal connector.
 
 ### 3. PLASTIC PEARLS:
