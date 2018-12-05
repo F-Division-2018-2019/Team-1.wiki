@@ -13,3 +13,14 @@ Flow chart
 ![](blob:https://web.whatsapp.com/927dcaac-7cea-464a-a83c-f263a1c81b51)
 
 * ## BILL OF MATERIALS
+|Sl.no|Name of the material|Materials with which the part is made up of|Description about the parts|Quantity required|Fabrication process if needed|
+|-------|-|-|-|-|-|
+|1|spikes|acrylic sheet\plastic|7cm in length|2|cutting ,bending|
+|2|Gear wheels|plastic|1(cm of radius)|9||
+|3|two way tape||20x9(cm)|||
+|4|Adapter||12v|1||
+|5|Nuts |metal|1(cm)|10||
+|6|Bolts|metal||10||
+|7|Connecting wires|||30|cutting|
+|8|servo motor||5gm-cm,360|1||
+|9|Motor driver||L298N|1||
