@@ -1,6 +1,6 @@
 ## Introduction
 * ### Need statement  - Making a bug bot 
-* ### Designers -  Manjunath K Korannavar(631), Vinayaksingh(653),Amrut R Putani(605), Chinmay M Chabbi (623),
+* ### Designers - Vinayaksingh(653),Manjunath K Korannavar(631),Amrut R Putani(605), Chinmay M Chabbi (623),
 * ### Client - Madhu Asundi 
 
 Sl.no|Questions to the client|Answers|O/F/C|
