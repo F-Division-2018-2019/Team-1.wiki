@@ -49,6 +49,11 @@ The above mentioned all planning phases are used to build the the model of sprin
 
 
 
+![](https://user-images.githubusercontent.com/42731291/49555382-aad51e80-f925-11e8-9202-10016f0cd7d9.png)
+
+
+
+
 ![](https://user-images.githubusercontent.com/42731291/49555174-fa671a80-f924-11e8-9413-80cd57f00a0e.png)
 
 
