@@ -30,5 +30,10 @@ Flow chart
 ## B. SPRINT BUILDING :
 Using the above materials our bot is to be constructed,after which the bot must be capable of biting when it detects an obstacle and even if it is in motion it has to stop its motion irrespective of MIT app commands through which the bot is to remotely controlled.the above mentioned all planning phases are used to build the the model of sprint 2.
 
+
+![](https://user-images.githubusercontent.com/42731291/49555595-71e97980-f926-11e8-945f-f58480473c4b.png)
+
+![](https://user-images.githubusercontent.com/42731291/49555650-9e04fa80-f926-11e8-89c5-c99074131914.png)
+
 ## C. SPRINT TESTING :
 As above mentioned the prepared bot should be capable of detecting the obstacl and start biting the obtacle along with possessing no motion and if no obstacle is detected it must be move according to the commands obtained through MIT.
